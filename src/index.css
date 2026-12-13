@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f5f1e8;
+    color: #30332e;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .editorial-shell {
+    @apply mx-auto w-full max-w-[850px] px-5 sm:px-8;
+  }
+
+  .btn-sage {
+    @apply inline-flex items-center justify-center gap-2.5 bg-charcoal px-7 py-3.5 text-xs font-medium uppercase tracking-[0.16em] text-ivory transition-colors duration-300 hover:bg-sage-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage focus-visible:ring-offset-2 focus-visible:ring-offset-ivory disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-bordergrey bg-white px-6 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-charcoal transition-colors duration-200 hover:border-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage focus-visible:ring-offset-2 focus-visible:ring-offset-ivory disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
